@@ -1,4 +1,4 @@
-The class `SlDatabase` allows you to work with _.mdf_ databases.
+The `SlDatabase` class allows you to work with _.mdf_ databases.
 
 * [Create databases]();
 * [Create tables]();
