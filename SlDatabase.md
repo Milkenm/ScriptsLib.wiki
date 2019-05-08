@@ -5,6 +5,6 @@ The class `SlDatabase` allows you to work with _.mdf_ databases.
 * [Insert data]();
 * [Select data]();
 * [Delete data]();
-* [Update data]();
+* [Update data]().
 
 Of course the program will not guess where the database is, so you can input the database location by giving the path to the *_DatabasePath* variable (example [here]()).
