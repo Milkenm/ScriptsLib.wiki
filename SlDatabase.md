@@ -4,7 +4,7 @@ You can:
 * [Create Database](https://github.com/Milkenm/ScriptsLib/wiki/Create-Database);
 * [Create Table](https://github.com/Milkenm/ScriptsLib/wiki/SlDatabase:-Create-Table);
 * [Insert Data](https://github.com/Milkenm/ScriptsLib/wiki/SlDatabase---Insert-Into);
-* [Select Data]();
+* [Select Data](https://github.com/Milkenm/ScriptsLib/wiki/SlDatabase---Select);
 * [Delete Data]();
 * [Update Data]().
 
