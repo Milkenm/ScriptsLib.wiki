@@ -3,6 +3,7 @@ The `SlDatabase` class allows you to work with _.mdf_ databases.
 You can:
 * [Create Database](https://github.com/Milkenm/ScriptsLib/wiki/Create-Database);
 * [Create Table](https://github.com/Milkenm/ScriptsLib/wiki/SlDatabase:-Create-Table);
+* [Delete Table](https://github.com/Milkenm/ScriptsLib/wiki/SlDatabase:-Delete-Table);
 * [Insert Data](https://github.com/Milkenm/ScriptsLib/wiki/SlDatabase---Insert-Into);
 * [Select Data](https://github.com/Milkenm/ScriptsLib/wiki/SlDatabase---Select);
 * [Delete Data]();
