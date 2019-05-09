@@ -12,9 +12,9 @@ using ScriptsLib.Database;
 
 namespace DefineDatabase
 {
-	public partial class DefineDatabase
+	public partial class Main : Form
 	{
-		public MainLoad()
+		public Main()
 		{
 			SlDatabase._DatabasePath = @"C:\Data\Database.mdf";
 		}
