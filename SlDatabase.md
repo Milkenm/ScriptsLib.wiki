@@ -1,5 +1,6 @@
 The `SlDatabase` class allows you to work with _.mdf_ databases.
 
+You can:
 * [Create databases]();
 * [Create tables]();
 * [Insert data]();
@@ -7,4 +8,4 @@ The `SlDatabase` class allows you to work with _.mdf_ databases.
 * [Delete data]();
 * [Update data]().
 
-Of course the program will not guess where the database is, so you can input the database location by giving the path to the *_DatabasePath* variable (example [here]()).
+Of course the program will not guess where the database is, so you need to input the database location by giving the path to the *_DatabasePath* variable (example [here](https://github.com/Milkenm/ScriptsLib/wiki/Database-Path)).
