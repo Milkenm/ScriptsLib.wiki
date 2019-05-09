@@ -25,4 +25,4 @@ namespace Scripts
 }
 ```
 
-*If you don't have a database, you can create one using the [CreateDatabase]() thing.*
+*If you don't have a database, you can create one using the [CreateDatabase](https://github.com/Milkenm/ScriptsLib/wiki/SlDatabase:-Create-Database) thing.*
