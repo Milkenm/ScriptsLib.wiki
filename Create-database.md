@@ -5,7 +5,7 @@ SlDatabase _Database = new SlDatabase
 _Database.CreateDatabase(<PATH>)
 ```
 ```markdown
-# Path: The location to save the database.
+# PATH: The location to save the database.
 ```
 **Example:**
 ```csharp
