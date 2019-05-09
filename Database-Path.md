@@ -6,11 +6,14 @@ For that, you need to insert that code line into your load event.
 ```csharp
 SlDatabase._DatabasePath = <PATH>;
 ```
+```markdown
+# PATH: The location where the database is located, including the database name.
+```
 **Example:**
 ```csharp
 using ScriptsLib.Database;
 
-namespace DefineDatabase
+namespace Scripts
 {
 	public partial class Main : Form
 	{
