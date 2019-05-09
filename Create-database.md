@@ -1,7 +1,7 @@
+
 **Syntax:**
 ```csharp
-SlDatabase _Database = new SlDatabase
-
+SlDatabase _Database = new SlDatabase();
 _Database.CreateDatabase(<PATH>)
 ```
 ```markdown
@@ -17,6 +17,7 @@ namespace Scripts
 	{
 		public Main()
 		{
+			SlDatabase _Database = new SlDatabase();
 			_Database.CreateDatabase(@"C:\Data\Database.mdf")
 		}
 	}
